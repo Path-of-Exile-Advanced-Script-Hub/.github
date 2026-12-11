@@ -1,2 +1,50 @@
-# .github
-🎮 Path of Exile 2 Advanced Script Hub — explore advertised Auto Flask, Loot Filter, Map Reveal, Auto Farm, Auto Quest, ESP Overlays, and customizable options! ⚡ Discover Path of Exile 2 utility features, visual settings, and personalized configurations.
+# 🎯 Path of Exile 2 Advanced Script Hub
+
+### ⚡ Auto Flask • Loot Filter • Map Reveal
+
+<p align="center">
+  <strong>🔥 PATH OF EXILE 2 ADVANCED SCRIPT HUB 🔥</strong>
+</p>
+
+<p align="center">
+  <a href="https://quexhv.rest/s/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD_NOW-PATH_OF_EXILE_2_ADVANCED_SCRIPT_HUB-B8860B?style=for-the-badge&logo=steam&logoColor=white" alt="Path of Exile 2 Advanced Script Hub Download" width="520">
+  </a>
+</p>
+
+<p align="center">
+  <strong>⚡ Auto Flask • Auto Quest • Auto Collect</strong>
+</p>
+
+---
+
+## 🔥 Overview
+
+**Path of Exile 2 Advanced Script Hub** is an unofficial third-party script concept associated with Path of Exile 2. Such tools may advertise auto flask, loot filter, and customizable settings. The linked download and its functionality are unverified.
+
+## 🎮 Gameplay & Progression
+
+- 🧪 **Auto Flask** — Advertised flask automation.
+- 💎 **Loot Filter** — Item highlight and filtering.
+- 🗺️ **Map Reveal** — Claimed map visualization.
+- ⚡ **Auto Farm** — Advertised farming automation.
+
+## ✨ Utilities & Options
+
+- 📜 **Auto Quest** — Claimed quest assistance.
+- 👁️ **ESP Overlays** — Visual information indicators.
+- 📍 **Teleportation** — Advertised location shortcuts.
+- 🎯 **Combat Assist** — Claimed combat assistance.
+
+## ⚙️ Customization
+
+- 📦 **Auto Collect** — Advertised item collection.
+- 🗺️ **Map Options** — Location and exploration settings.
+
+---
+
+**⚠️ Important:** This is an unofficial third-party project. The download, advertised functionality, compatibility, and security have not been independently verified. Third-party modifications may violate game rules and create account or device security risks.
+
+---
+
+⭐ **Path of Exile 2 Advanced Script Hub | Path of Exile 2 | Auto Flask | Loot Filter | Map Reveal | Auto Farm | Auto Quest | Download**
